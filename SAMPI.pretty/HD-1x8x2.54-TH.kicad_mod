@@ -1,0 +1,217 @@
+(footprint "HD-1x8x2.54-TH"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -2.032 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "46e0f083-74e8-45d2-98dc-c5a38d1394da")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "HD-1x8x2.54-TH"
+		(at 0 -0.832 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "55e72398-aa91-4644-849e-bbf51676d915")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.01)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at -8.89 -5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "916d37b9-1c74-499f-a805-2f074c13da8e")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.01)
+			)
+		)
+	)
+	(property "Description" ""
+		(at -8.89 -5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c0e7d0cb-4ee6-4dea-b253-9a3297d567e7")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.01)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -10.15 -1.25)
+		(end -9.15 -1.25)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "17b66607-11af-4754-8e75-0c316b124232")
+	)
+	(fp_line
+		(start -10.15 1.25)
+		(end -10.15 -1.25)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "3a919719-6661-404c-be0c-df26f6daa634")
+	)
+	(fp_line
+		(start -10.15 1.25)
+		(end -9.15 1.25)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "4f6d3c0c-affe-45b2-aeb4-91eb21236885")
+	)
+	(fp_line
+		(start 10.15 -1.25)
+		(end -8.16 -1.25)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "739e90dc-60cf-4ad0-a6b1-6a2fb42d88e6")
+	)
+	(fp_line
+		(start 10.15 1.25)
+		(end -8.15 1.25)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "39c77208-3e9d-472c-896e-d7b974a46f30")
+	)
+	(fp_line
+		(start 10.15 1.25)
+		(end 10.15 -1.25)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f53dfaaf-c94c-4c03-911f-bc44fbc451d2")
+	)
+	(fp_rect
+		(start -10.45 -1.55)
+		(end 10.45 1.55)
+		(stroke
+			(width 0.01)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "acdca627-a347-434c-9f14-c0b246261bee")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0.368 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "3f31abc4-6cc3-4367-929e-de00929c849a")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.01)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at -8.89 0)
+		(size 1.8 1.8)
+		(drill 1.02)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d3b5cce0-0b71-4e0a-b030-0b93cb239974")
+	)
+	(pad "2" thru_hole circle
+		(at -6.35 0)
+		(size 1.8 1.8)
+		(drill 1.02)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "dde60138-bee5-442a-a7d8-3adf6924e431")
+	)
+	(pad "3" thru_hole circle
+		(at -3.81 0)
+		(size 1.8 1.8)
+		(drill 1.02)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e71e9bd3-d41e-45d1-b91b-b511fe8059a1")
+	)
+	(pad "4" thru_hole circle
+		(at -1.27 0)
+		(size 1.8 1.8)
+		(drill 1.02)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "5857eae3-c82d-47de-8497-4db05302819b")
+	)
+	(pad "5" thru_hole circle
+		(at 1.27 0)
+		(size 1.8 1.8)
+		(drill 1.02)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "61ebd404-1741-42fa-add1-2c5c1b49dfbb")
+	)
+	(pad "6" thru_hole circle
+		(at 3.81 0)
+		(size 1.8 1.8)
+		(drill 1.02)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "bd387077-7b3d-4e9e-b7e7-b06362327a93")
+	)
+	(pad "7" thru_hole circle
+		(at 6.35 0)
+		(size 1.8 1.8)
+		(drill 1.02)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d8985bff-2322-46b5-b6a1-2ca600e59e22")
+	)
+	(pad "8" thru_hole circle
+		(at 8.89 0)
+		(size 1.8 1.8)
+		(drill 1.02)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "5b008fbc-ac23-4c4c-980c-27020e95cf22")
+	)
+	(embedded_fonts no)
+	(model "${SAMPI_3DMODEL_DIR}/61300811121.stp"
+		(offset
+			(xyz 0 0 1.27)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)
